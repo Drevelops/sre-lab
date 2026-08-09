@@ -1,0 +1,22 @@
+# Terraform state contains resource IDs and can contain secrets.
+# Never commit it.
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+
+# Variable files may contain your home IP or other private values
+*.tfvars
+!example.tfvars
+
+# SSH keys - should never be near this repo, but belt and braces
+*.pem
+id_rsa*
+id_ed25519*
+
+# Ansible
+*.retry
+vault-password*
+
+.DS_Store
